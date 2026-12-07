@@ -1,5 +1,8 @@
 name: Lint Shell
-on: [push, pull_request]
+on:
+  push:
+    branches: [latest]
+  pull_request:
 jobs:
   shell:
     uses: open-contracting/.github/.github/workflows/shell.yml@main
